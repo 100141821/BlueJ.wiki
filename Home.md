@@ -1,6 +1,6 @@
 Welcome to the BlueJ wiki!
-# Wiki Home Page: Andrei Cruceru ID: 21901339
-## BSc Cyber Security
+# Wiki Home Page: Abbas Raziq ID: 21901339
+## BSc (Hons) Digital and Technology Solutions
 A paragraph of your interests in computing and why you enrolled in your course
 ## CO452 Lesson : Tue 10:30 Nick (moved to Fri 10:30)
 ## Course Work Assessment Part A
