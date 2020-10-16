@@ -1,12 +1,11 @@
 Welcome to the BlueJ wiki!
 # Wiki Home Page: Abbas Raziq ID: 
 ## BSc (Hons) Digital and Technology Solutions
-A paragraph of your interests in computing and why you enrolled in your course
-## CO452 Lesson : Tue 10:30 Nick (moved to Fri 10:30)
+I have enrolled in this course to learn more about the software side of computing but to also achieve a degree. My employee wishes me to have a degree in computing. 
+## CO452 Lesson : Fri 12:00 - 02:00 Andrew Stephenson
 ## Course Work Assessment Part A
 1. [App01: LabClass]()   
 2. [App02: Ticket Machine]()   
 3. [App03: Student Grades]()   
 4. [App04: Stock Management]()
 ## Course Work Assessment Part B
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
