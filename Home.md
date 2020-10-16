@@ -7,5 +7,5 @@ I have enrolled in this course to learn more about the software side of computin
 1. [App01: LabClass](https://github.com/100141821/BlueJ/wiki/App01-Lab-Classes)   
 2. [App02: Ticket Machine](https://github.com/100141821/BlueJ/wiki/App02-Ticket-Machine)   
 3. [App03: Student Grades](https://github.com/100141821/BlueJ/wiki/App03-Student-Grades)   
-4. [App04: Stock Management]()
+4. [App04: Stock Management](https://github.com/100141821/BlueJ/wiki/App04-Product-Stock)
 ## Course Work Assessment Part B
