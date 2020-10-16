@@ -4,7 +4,7 @@ Welcome to the BlueJ wiki!
 I have enrolled in this course to learn more about the software side of computing but to also achieve a degree. My employee wishes me to have a degree in computing. 
 ## CO452 Lesson : Fri 12:00 - 02:00 Andrew Stephenson
 ## Course Work Assessment Part A
-1. [App01: LabClass]()   
+1. [App01: LabClass](https://github.com/100141821/BlueJ/wiki/App01-Lab-Classes)   
 2. [App02: Ticket Machine]()   
 3. [App03: Student Grades]()   
 4. [App04: Stock Management]()
